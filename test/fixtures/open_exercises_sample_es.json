@@ -1,0 +1,42 @@
+{
+  "name": "open-exercises-3d",
+  "version": "1.2.0",
+  "license": "CC-BY-SA-4.0",
+  "url": "https://github.com/yupipi93/open-exercises-3d",
+  "language": "es",
+  "count": 3,
+  "exercises": [
+    {
+      "id": "everkinetic-33",
+      "name": "Flexión y extensión estática del cuello",
+      "credits": {
+        "name": {
+          "status": "machine",
+          "from": "en",
+          "author": "open-exercises-3d (AI-assisted)",
+          "license": "CC-BY-SA-4.0"
+        },
+        "steps": {
+          "status": "machine",
+          "from": "en",
+          "author": "open-exercises-3d (AI-assisted)",
+          "license": "CC-BY-SA-4.0"
+        }
+      },
+      "steps": [
+        "Ponte de pie o siéntate con la cabeza en posición neutra.",
+        "Coloca las dos manos en la frente y presiona la cabeza contra las manos, contrayendo los músculos del cuello, sin dejar que la cabeza se mueva hacia delante.",
+        "Mantén al menos 30 segundos.",
+        "Repite con las manos en la parte posterior de la cabeza, presionando hacia atrás contra ellas."
+      ]
+    },
+    {
+      "id": "wger-1",
+      "name": "Sentadilla con peso corporal",
+      "steps": []
+    },
+    {
+      "name": "Registro incompleto"
+    }
+  ]
+}

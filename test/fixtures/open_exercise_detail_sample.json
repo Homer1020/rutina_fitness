@@ -1,0 +1,56 @@
+{
+  "id": "everkinetic-33",
+  "name": {
+    "en": "Static Neck Flexion and Extension",
+    "es": "Flexión y extensión estática del cuello"
+  },
+  "description": {
+    "en": "An exercise to either build or warm-up front and back neck muscles."
+  },
+  "steps": {
+    "es": [
+      "Ponte de pie o siéntate con la cabeza en posición neutra.",
+      "Coloca las dos manos en la frente y presiona la cabeza contra las manos, contrayendo los músculos del cuello, sin dejar que la cabeza se mueva hacia delante.",
+      "Mantén al menos 30 segundos.",
+      "Repite con las manos en la parte posterior de la cabeza, presionando hacia atrás contra ellas."
+    ]
+  },
+  "muscles": {
+    "primary": ["traps"],
+    "secondary": ["lower_back"]
+  },
+  "equipment": ["bodyweight"],
+  "images": {
+    "width": 491,
+    "height": 614,
+    "thumb": "images/everkinetic-33/thumb.webp",
+    "card": "images/everkinetic-33/card.webp",
+    "animation": "images/everkinetic-33/animation.webp",
+    "credit": {
+      "author": "gym-week, adapted from Z-Anatomy and BodyParts3D",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  "origin": {
+    "source": "everkinetic",
+    "author": "Everkinetic (Greg Priday)",
+    "license": "CC-BY-SA-4.0",
+    "url": "https://github.com/everkinetic/data"
+  },
+  "provenance": {
+    "name": {
+      "es": {
+        "status": "machine",
+        "author": "open-exercises-3d (AI-assisted)",
+        "license": "CC-BY-SA-4.0"
+      }
+    },
+    "steps": {
+      "es": {
+        "status": "machine",
+        "author": "open-exercises-3d (AI-assisted)",
+        "license": "CC-BY-SA-4.0"
+      }
+    }
+  }
+}

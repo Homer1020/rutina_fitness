@@ -1,0 +1,9 @@
+{
+  "muscles": {
+    "traps": {"en": "Traps", "es": "Trapecios"},
+    "lower_back": {"en": "Lower back", "es": "Zona lumbar"}
+  },
+  "equipment": {
+    "bodyweight": {"en": "Bodyweight", "es": "Peso corporal"}
+  }
+}
